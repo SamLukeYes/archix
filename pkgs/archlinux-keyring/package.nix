@@ -7,14 +7,14 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "archlinux-keyring";
-  version = "20260909";
+  version = "20261204";
 
   src = fetchFromGitLab {
     domain = "gitlab.archlinux.org";
     owner = "archlinux";
     repo = pname;
     rev = version;
-    hash = "sha256-M/Tqu/X+3OjRDg/8EkXsTp8TEGAqshLsvJbE40I3shI=";
+    hash = "sha256-v+oekJra5J/iDuzQ67mjQGn0o4DVqhdg42PyNHi2UBw=";
   };
 
   nativeBuildInputs = [ python3 sequoia-sq ];
